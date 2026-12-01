@@ -36,6 +36,7 @@
       this.ActionReleaseNotes = new System.Windows.Forms.ToolStripMenuItem();
       this.ActionReadme = new System.Windows.Forms.ToolStripMenuItem();
       this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
+      this.ActionPreviewModeNotice = new System.Windows.Forms.ToolStripMenuItem();
       this.ActionCheckUpdate = new System.Windows.Forms.ToolStripMenuItem();
       this.Separator3 = new System.Windows.Forms.ToolStripSeparator();
       this.MenuApplication = new System.Windows.Forms.ToolStripMenuItem();
@@ -55,7 +56,7 @@
       this.ActionAuthorHome = new System.Windows.Forms.ToolStripMenuItem();
       this.ActionContact = new System.Windows.Forms.ToolStripMenuItem();
       this.SeparatorAuthor1 = new System.Windows.Forms.ToolStripSeparator();
-      this.ActionTwitter = new System.Windows.Forms.ToolStripMenuItem();
+      this.ActionBluesky = new System.Windows.Forms.ToolStripMenuItem();
       this.ActionYouTube = new System.Windows.Forms.ToolStripMenuItem();
       this.SeparatorAuthor2 = new System.Windows.Forms.ToolStripSeparator();
       this.ActionLinkedIn = new System.Windows.Forms.ToolStripMenuItem();
@@ -65,7 +66,6 @@
       this.ActionHebrewLetters = new System.Windows.Forms.ToolStripMenuItem();
       this.ActionHebrewWords = new System.Windows.Forms.ToolStripMenuItem();
       this.toolStripSeparator10 = new System.Windows.Forms.ToolStripSeparator();
-      this.ActionPreviewModeNotice = new System.Windows.Forms.ToolStripMenuItem();
       this.ActionViewLog = new System.Windows.Forms.ToolStripMenuItem();
       this.ActionViewStats = new System.Windows.Forms.ToolStripMenuItem();
       this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
@@ -139,6 +139,12 @@
       // 
       this.toolStripSeparator1.Name = "toolStripSeparator1";
       resources.ApplyResources(this.toolStripSeparator1, "toolStripSeparator1");
+      // 
+      // ActionPreviewModeNotice
+      // 
+      resources.ApplyResources(this.ActionPreviewModeNotice, "ActionPreviewModeNotice");
+      this.ActionPreviewModeNotice.Name = "ActionPreviewModeNotice";
+      this.ActionPreviewModeNotice.Click += new System.EventHandler(this.ActionShowPreviewModeNotice_Click);
       // 
       // ActionCheckUpdate
       // 
@@ -251,7 +257,7 @@
             this.ActionAuthorHome,
             this.ActionContact,
             this.SeparatorAuthor1,
-            this.ActionTwitter,
+            this.ActionBluesky,
             this.ActionYouTube,
             this.SeparatorAuthor2,
             this.ActionLinkedIn,
@@ -278,13 +284,13 @@
       this.SeparatorAuthor1.Name = "SeparatorAuthor1";
       resources.ApplyResources(this.SeparatorAuthor1, "SeparatorAuthor1");
       // 
-      // ActionTwitter
+      // ActionBluesky
       // 
-      this.ActionTwitter.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
-      resources.ApplyResources(this.ActionTwitter, "ActionTwitter");
-      this.ActionTwitter.Name = "ActionTwitter";
-      this.ActionTwitter.Tag = "https://twitter.com/ordisoftware";
-      this.ActionTwitter.Click += new System.EventHandler(this.ActionOpenWebsiteURL_Click);
+      this.ActionBluesky.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
+      resources.ApplyResources(this.ActionBluesky, "ActionBluesky");
+      this.ActionBluesky.Name = "ActionBluesky";
+      this.ActionBluesky.Tag = "https://bsky.app/profile/ordisoftware.com";
+      this.ActionBluesky.Click += new System.EventHandler(this.ActionOpenWebsiteURL_Click);
       // 
       // ActionYouTube
       // 
@@ -350,12 +356,6 @@
       this.toolStripSeparator10.Name = "toolStripSeparator10";
       resources.ApplyResources(this.toolStripSeparator10, "toolStripSeparator10");
       // 
-      // ActionPreviewModeNotice
-      // 
-      resources.ApplyResources(this.ActionPreviewModeNotice, "ActionPreviewModeNotice");
-      this.ActionPreviewModeNotice.Name = "ActionPreviewModeNotice";
-      this.ActionPreviewModeNotice.Click += new System.EventHandler(this.ActionShowPreviewModeNotice_Click);
-      // 
       // ActionViewLog
       // 
       resources.ApplyResources(this.ActionViewLog, "ActionViewLog");
@@ -412,7 +412,7 @@
     public System.Windows.Forms.ToolStripMenuItem ActionAuthorHome;
     public System.Windows.Forms.ToolStripMenuItem ActionContact;
     private System.Windows.Forms.ToolStripSeparator SeparatorAuthor1;
-    public System.Windows.Forms.ToolStripMenuItem ActionTwitter;
+    public System.Windows.Forms.ToolStripMenuItem ActionBluesky;
     public System.Windows.Forms.ToolStripMenuItem ActionYouTube;
     private System.Windows.Forms.ToolStripSeparator SeparatorAuthor2;
     public System.Windows.Forms.ToolStripMenuItem ActionLinkedIn;
